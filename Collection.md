@@ -1,1 +1,1 @@
-![Collection](http://image.slidesharecdn.com/java-120121111312-phpapp01/95/java-6-1024.jpg?cb=1327145157)
+![Collection](https://drive.google.com/open?id=0B9E-fi6urGxaWG9Pa1JCWVBjeHc)
